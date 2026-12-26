@@ -1,0 +1,15 @@
+# Excel temporary / lock files
+~$*.xlsx
+~$*.xlsm
+~$*.xls
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python / virtual environments (if added later)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
