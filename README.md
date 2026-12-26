@@ -99,7 +99,8 @@ global-job-market-pay-transparency/
 │   ├── kpi-transparency.svg                     # Pay transparency rate card
 │   ├── kpi-companies.svg                        # Hiring companies & top sector card
 │   ├── kpi-remote.svg                           # Remote flexibility share card
-│   └── header-dashboard.svg                     # Dashboard showcase header bar
+│   ├── header-dashboard.svg                     # Dashboard showcase header bar
+│   └── footer.svg                               # Repository footer & author attribution banner
 ├── data/
 │   ├── raw/
 │   │   └── linkedin_jobs_sample.csv             # 10,010-row sample of individual job postings
@@ -128,3 +129,15 @@ global-job-market-pay-transparency/
    summary = pd.read_csv("data/summary/country_summary.csv")
    salaries = pd.read_csv("data/summary/country_salaries.csv")
    ```
+
+---
+
+<p align="center">
+  <a href="https://github.com/HarshChoudhary2003/global-job-market-pay-transparency">
+    <img src="assets/footer.svg" width="100%" alt="Built by HarshChoudhary2003 — Global Job Market and Pay Transparency (Nov 2026)">
+  </a>
+</p>
+
+<p align="center">
+  <sub>Made by <a href="https://github.com/HarshChoudhary2003"><strong>HarshChoudhary2003</strong></a> · Data Source: LinkedIn Jobs (Nov 2026) · <a href="#">Back to top ↑</a></sub>
+</p>
